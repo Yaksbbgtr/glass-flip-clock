@@ -1,0 +1,6 @@
+{
+  "platter":   { "version": "3.4", "notes": "Adds update notifications.", "url": "https://app.gumroad.com/library" },
+  "dropdeck":  { "version": "2.3", "notes": "Adds update notifications.", "url": "https://app.gumroad.com/library" },
+  "flipclock": { "version": "1.6", "notes": "Adds update notifications.", "url": "https://app.gumroad.com/library" },
+  "outside":   { "version": "1.2", "notes": "Adds update notifications.", "url": "https://app.gumroad.com/library" }
+}
