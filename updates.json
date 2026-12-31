@@ -1,5 +1,5 @@
 {
-  "platter":   { "version": "3.5.1", "notes": "A darker walnut look. Click the desktop widget to open Customize.", "url": "https://app.gumroad.com/library" },
+  "platter":   { "version": "3.5.2", "notes": "Fixes the desktop widget showing play and pause the wrong way round, and brings the floating turntable back if it ends up off the screen.", "url": "https://app.gumroad.com/library" },
   "dropdeck":  { "version": "2.4", "notes": "Clipboard history uses much less memory for images. The basket's Downloads tile now saves to your Downloads folder.", "url": "https://app.gumroad.com/library" },
   "flipclock": { "version": "1.7.1", "notes": "New Walnut look for the desktop widgets. Click a widget to open Widget Settings.", "url": "https://app.gumroad.com/library" },
   "outside":   { "version": "1.3", "notes": "The desktop widget now moves: falling rain, drifting snow and light on the glass. Uses less power when the window is hidden.", "url": "https://app.gumroad.com/library" }
